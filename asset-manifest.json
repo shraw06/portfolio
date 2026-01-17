@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.52762df1.css",
+    "main.js": "/portfolio/static/js/main.38647a66.js",
+    "static/js/453.b05d8aa5.chunk.js": "/portfolio/static/js/453.b05d8aa5.chunk.js",
+    "static/media/bg-light.png": "/portfolio/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/image copy.png": "/portfolio/static/media/image copy.e7843e50aaa149045a79.png",
+    "static/media/bg-dark.png": "/portfolio/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/mock08.png": "/portfolio/static/media/mock08.a122058a1c9f3efc5858.png",
+    "static/media/mock07.png": "/portfolio/static/media/mock07.7853f3d0dd4522c7cd17.png",
+    "static/media/mock09.png": "/portfolio/static/media/mock09.909432b07136d6e3ad48.png",
+    "static/media/mock10.png": "/portfolio/static/media/mock10.908a8fa8a1091521b790.png",
+    "static/media/mock03.png": "/portfolio/static/media/mock03.a744e9e236a50f85780e.png",
+    "static/media/mock06.png": "/portfolio/static/media/mock06.9de441f57df670a2583b.png",
+    "index.html": "/portfolio/index.html",
+    "main.52762df1.css.map": "/portfolio/static/css/main.52762df1.css.map",
+    "main.38647a66.js.map": "/portfolio/static/js/main.38647a66.js.map",
+    "453.b05d8aa5.chunk.js.map": "/portfolio/static/js/453.b05d8aa5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.52762df1.css",
+    "static/js/main.38647a66.js"
+  ]
+}
